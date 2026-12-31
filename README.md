@@ -173,18 +173,18 @@ Every answer comes with how it was computed. For example:
 |---|---|
 | ✅ **Android 8.0 or newer** | Phones and tablets |
 | ❌ **Not on** | iPhone, iPad, or Android 7 and older |
-| 📶 **Internet** | Not needed. Used only to check GitHub for a new version (you can switch that off) |
+| 📶 **Internet** | Not needed. Used only to look for a new version (you can switch that off) |
 | 💾 **Space** | About 30 MB to download, plus your records |
 
 ## Privacy
 
 No account, no ads, no analytics. What you enter stays on your phone. A file leaves it only when you save a backup or share something yourself.
 
-The internet is used for one thing: reading a small file on GitHub that says which version is the newest and, if you tap update, downloading it. Nothing about you is sent. You can switch the check off in **Iba pa**.
+The internet is used for one thing: reading a small file on our own site (ipon.psanguan.com) that says which version is the newest and, if you tap update, downloading it from GitHub. Nothing about you is sent. You can switch the check off in **Iba pa**.
 
 | Permission | Why |
 |---|---|
-| Internet, network state | Check GitHub for a new version and download it |
+| Internet, network state | Look for a new version and download it |
 | Install apps | Install the new version. Android asks you each time |
 | Notifications | Payday, bills, paluwagan, streak and Budol Blocker reminders |
 | Fingerprint | Unlock the app, if you turn it on |
