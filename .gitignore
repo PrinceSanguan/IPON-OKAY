@@ -1,0 +1,10 @@
+# The public repo carries ONLY the README and its pictures (same as the Okay family).
+# Everything is ignored first, then those few are let back in: source code, keys, local.properties,
+# APKs and any file added later stay on this PC. The APK goes in a GitHub Release, not in the repo.
+*
+!.gitignore
+!README.md
+!docs/
+!docs/readme/
+!docs/readme/*.png
+!docs/readme/*.gif
