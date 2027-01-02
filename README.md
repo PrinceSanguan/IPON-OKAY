@@ -27,9 +27,9 @@
 
 | Where will you use it? | Get it here |
 |---|---|
-| 📱 **Android phone or tablet** | [**IPON-OKAY 1.0.0**](https://github.com/PrinceSanguan/IPON-OKAY/releases/latest): tap `IponOkay-1.0.0.apk` under **Assets** |
+| 📱 **Android phone or tablet** | [**IPON-OKAY 1.1.0**](https://github.com/PrinceSanguan/IPON-OKAY/releases/latest): tap `IponOkay-1.1.0.apk` under **Assets** |
 
-> **Tagalog:** Buksan ang link sa **Chrome** (hindi sa loob ng Facebook o Messenger), i-tap ang `IponOkay-1.0.0.apk`, tapos **Install**. Kapag sinabi ng phone na bawal, i-on ang **"Allow from this source"** at i-tap ulit ang Install. Libre ito, walang ads, walang account, at gumagana kahit walang data.
+> **Tagalog:** Buksan ang link sa **Chrome** (hindi sa loob ng Facebook o Messenger), i-tap ang `IponOkay-1.1.0.apk`, tapos **Install**. Kapag sinabi ng phone na bawal, i-on ang **"Allow from this source"** at i-tap ulit ang Install. Libre ito, walang ads, walang account, at gumagana kahit walang data.
 
 ## Why IPON-OKAY
 
@@ -109,7 +109,7 @@ Every answer comes with how it was computed. For example:
 
 | | |
 |---|---|
-| 🎯 **Goals** | A name, an amount, a date and a picture. Every hulog (deposit) recalculates what's left per payday, and if the date is too tight, it shows a date you can really reach. |
+| 🎯 **Goals** | A name, an amount, a date and a picture. Every hulog (deposit) recalculates what's left per payday, and if the date is too tight, it shows a date you can really reach. Or save a set amount a day, like ₱50, with no total and no deadline. |
 | 📅 **Sweldo mode** | 15/30, weekly, monthly, daily or irregular pay. On payday it reminds you to set money aside first. |
 | 🐷 **Digital alkansya** | Coins drop with sound and vibration, and at 100% you break the bank and see how you did it. |
 | ⚡ **Home screen widget** | +₱20, +₱50, +₱100 or any amount, without opening the app. With Undo. |
@@ -141,9 +141,9 @@ Every answer comes with how it was computed. For example:
 
 | | |
 |---|---|
-| 👥 **Paluwagan** | Members, rounds, who has paid, who's next, with a photo as proof. Entries can be voided but not erased. |
+| 👥 **Paluwagan** | Members, rounds, who has paid, who's next, with a photo as proof. Equal shares, or only a minimum, where the payout is what really came in. Entries can be voided but not erased. |
 | 🧾 **Receipt scanner** | Take a photo or pick one. The total, shop and date are read on your phone; you check them before saving. |
-| 💸 **Spending, income and bills** | Simple lists by category and month, with a reminder before a bill is due. |
+| 💸 **Spending, income and bills** | Simple lists by category and month, what's left of the month's income, and a reminder before a bill is due. |
 
 ### Keep it private
 
@@ -164,7 +164,7 @@ Every answer comes with how it was computed. For example:
 
 ## Install
 
-1. **Open this page in Chrome** (not inside Facebook or Messenger). Open the [latest release](https://github.com/PrinceSanguan/IPON-OKAY/releases/latest) and tap **IponOkay-1.0.0.apk** under **Assets**.
+1. **Open this page in Chrome** (not inside Facebook or Messenger). Open the [latest release](https://github.com/PrinceSanguan/IPON-OKAY/releases/latest) and tap **IponOkay-1.1.0.apk** under **Assets**.
 2. **Open the file** when it finishes downloading. If Android asks, allow Chrome to **install unknown apps**. Every app installed from outside the Play Store needs this once.
 3. If **Google Play Protect** shows a warning, tap **More details → Install anyway**.
 4. **Open IPON-OKAY,** say when you're paid, and make your first goal.
@@ -186,7 +186,7 @@ The internet is used for one thing: reading a small file on our own site (ipon.p
 |---|---|
 | Internet, network state | Look for a new version and download it |
 | Install apps | Install the new version. Android asks you each time |
-| Notifications | Payday, bills, paluwagan, streak and Budol Blocker reminders |
+| Notifications | Payday, daily goal, bills, paluwagan, streak and Budol Blocker reminders |
 | Fingerprint | Unlock the app, if you turn it on |
 | Vibration | When a coin drops or the bank breaks |
 | Wake lock, foreground service | Used by the Android widget library to refresh the widget |
